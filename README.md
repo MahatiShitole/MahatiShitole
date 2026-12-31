@@ -1,18 +1,18 @@
 ![Mahati Shitole, AI Product Management. AI x Product | AI/ML.](assets/mahati-shitole.png)
 
-# Mahati Shitole · AI Product Management
+**AI Product Management | AI Evaluation · Product Discovery · 0→1 Delivery · Human-in-the-Loop Design**
 
-I built [Think It Out Loud](https://speak.mahatishitole.in/) because I could explain an idea on paper and still lose the thread when someone asked me to explain it in a meeting.
-
-I work across product strategy, AI/ML and product execution. Based in Mumbai, India, I’m looking for **Product Manager and AI Product Manager roles**.
+I’m **Mahati Shitole**, based in Mumbai and looking for **Product Manager and AI Product Manager roles**. I built [Think It Out Loud](https://speak.mahatishitole.in/) because I could explain an idea on paper and still lose the thread in a meeting.
 
 [Portfolio](https://www.mahatishitole.in/) · [LinkedIn](https://www.linkedin.com/in/mahatishitole/) · [The AI Stack](https://www.linkedin.com/newsletters/the-ai-stack-7375868580665491456) · [Work email](mailto:work@mahatishitole.in)
 
-## About me
+## Five skills in practice
 
-My first question about an AI feature is what happens when it gets something wrong. I learned to ask it while working on training data for autonomous vehicles. A small ambiguity in a labelling guideline could turn into the same mistake across many examples.
-
-That lesson shaped my speaking app. When the browser misses a word, you can correct the transcript. When it misses everything, you can still play a successful recording. The report shows a dash for missing numbers rather than treating missing evidence as poor performance.
+- **AI evaluation & human review** · [Forge AI](https://github.com/MahatiShitole/forge-ai/blob/main/docs/evaluation.md) scored “I have never used SQL” above a relevant paraphrase (**0.726 vs 0.356**). Reviewers now see the passage beside the score.
+- **Product discovery & prioritisation** · [Informal feedback from 12 people](https://github.com/MahatiShitole/think-it-out-loud-product-case-study#what-i-learned-before-adding-more-features) led me to prioritise playback and review. I deferred streaks to see whether practice alone brings people back.
+- **Shipping & iteration** · I took [transcript correction](https://github.com/MahatiShitole/think-it-out-loud-product-case-study/blob/main/documentation/01-product-requirements.pdf#page=3) from spec to [live feature](https://speak.mahatishitole.in/). Edits update word count and pace without changing the recording.
+- **Product analytics & experimentation** · [My proposed study](https://github.com/MahatiShitole/think-it-out-loud-product-case-study#the-next-product-question) asks how many people finish a recording, retry without prompting and return within seven days. The app doesn’t track these events.
+- **Workflow design & reliability** · In the [EHS demo](https://github.com/MahatiShitole/ehs-management-system/blob/main/docs/validation.md), I separated implementation from verification. Exact ID matching keeps costs for `INC-01` separate from `INC-010`.
 
 ## Featured products
 
@@ -21,21 +21,25 @@ That lesson shaped my speaking app. When the browser misses a word, you can corr
 **Think It Out Loud · Founder & Product Lead**  
 A free, English-first practice tool for college students and job seekers. Pick an unfamiliar prompt, record a short answer, listen back and decide what to try differently.
 
-I took the product from an idea to a public launch. I used informal feedback from **12 people** and compared six alternatives to scope the first experience. The release audit checked **nine live prompt flows** and **31 automated tests passed**. Those checks cover software behaviour, not speech recognition accuracy or learning gains.
+I compared six alternatives and took the product from idea to launch. The release review covered **nine live prompt flows**, and **31 automated tests passed**. Those checks cover software behaviour, not speech recognition accuracy or learning gains.
 
 [Try the product](https://speak.mahatishitole.in/) · [Read the case study](https://github.com/MahatiShitole/think-it-out-loud-product-case-study) · [Open the five product documents](https://github.com/MahatiShitole/think-it-out-loud-product-case-study/tree/main/documentation)
 
 [![Forge AI: Career intelligence and recruitment. AI product case study.](https://raw.githubusercontent.com/MahatiShitole/forge-ai/main/assets/forge-ai.png)](https://github.com/MahatiShitole/forge-ai)
 
 **Forge AI · Product discovery and development · Four-person academic team**  
-I interviewed job seekers and a recruiter, then helped build a tool for comparing résumés with job descriptions. Our project earned **KSCST Best Project of the Year** recognition. A follow-up test showed why a reviewer needs to see the text: “I have never used SQL” landed in the same group as “I have used SQL.”
+I interviewed job seekers and a recruiter, then helped build a tool for comparing résumés with job descriptions. Our project earned **KSCST Best Project of the Year** recognition. A follow-up test compared three fictional excerpts to show where semantic matching fails.
+
+**Tools:** Python · Sentence Transformers · FAISS · Streamlit
 
 [Explore Forge AI](https://github.com/MahatiShitole/forge-ai) · [Read the experiment](https://github.com/MahatiShitole/forge-ai/blob/main/docs/evaluation.md)
 
 [![EHS Management System. From incident report to verified action.](https://raw.githubusercontent.com/MahatiShitole/ehs-management-system/main/assets/ehs-management.png)](https://github.com/MahatiShitole/ehs-management-system)
 
 **EHS Management System · Workflow design and risk analysis**  
-When is a corrective action really complete? I separated implementation from verification in a guided demo and fixed a report that mixed costs across incidents. Two fictional cases also show why different risks can share the same score.
+Two fictional incidents have the same risk score of 72. One has higher severity, the other higher occurrence. I kept the inputs visible so reviewers can see what the total hides.
+
+**Tools:** Python · Streamlit · pandas · Plotly · Excel
 
 [Explore the project](https://github.com/MahatiShitole/ehs-management-system) · [Read the case study](https://github.com/MahatiShitole/ehs-management-system/blob/main/docs/ehs-case-study.pdf)
 
@@ -43,14 +47,11 @@ When is a corrective action really complete? I separated implementation from ver
 
 ![Discover: user research. Prioritize: MVP decisions. Deliver: release QA. Evaluate: ASR reliability.](assets/product-skills.png)
 
-- **Discovery:** I turned a personal pain point into a job to be done, compared existing tools and separated early feedback from evidence of wider demand.
-- **Prioritisation:** I kept practice free and account-free. People suggested streaks and subscriptions, but I wanted to see whether a useful first session would bring them back.
-- **Execution:** I mapped the user journey, wrote requirements and acceptance criteria, and reviewed recording, permission and sharing failures.
-- **Measurement plan:** I defined activation, completion and seven-day return questions. The product does not collect these events today.
+While working on training data for autonomous vehicles, I saw how one ambiguous labelling rule could affect many examples. I now ask what happens when a model gets something wrong.
 
 ## AI product management
 
-**Applied:** I chose browser speech recognition for the transcript and straightforward calculations for pace, word counts and possible fillers. A person can correct the text and see the numbers change. The recording and estimated pauses stay the same.
+**Failure handling:** If speech recognition fails, speakers can still play a successful recording. The report shows a dash for missing metrics rather than treating missing text as silence.
 
 **Evaluation design:** I would measure transcription errors against a human reference, time how long text takes to appear, and compare filler precision and recall across devices and accents. These are proposed checks, not measured results.
 
@@ -61,7 +62,7 @@ When is a corrective action really complete? I separated implementation from ver
 | Area | Applied work |
 | --- | --- |
 | AI data quality | Video annotation, labelling standards, QA review and error analysis |
-| Engineering | Python automation, data validation, Linux, version control and CI/CD |
+| Engineering | Automation, data validation, Linux, version control and CI/CD |
 | Product delivery | GitHub, Cloudflare Pages, browser APIs, release testing and technical documentation |
 | Decision support | Risk scoring, fishbone diagrams, dashboards and Google Sheets synchronisation |
 
