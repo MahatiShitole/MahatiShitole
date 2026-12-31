@@ -14,7 +14,7 @@ My first question about an AI feature is what happens when it gets something wro
 
 That lesson shaped my speaking app. When the browser misses a word, you can correct the transcript. When it misses everything, you can still play a successful recording. The report shows a dash for missing numbers rather than treating missing evidence as poor performance.
 
-## Featured product
+## Featured products
 
 [![Think It Out Loud. A speaking playground for students, shown on its real home screen. Open the case study.](assets/think-it-out-loud.png)](https://github.com/MahatiShitole/think-it-out-loud-product-case-study)
 
@@ -25,7 +25,14 @@ I took the product from an idea to a public launch. I used informal feedback fro
 
 [Try the product](https://speak.mahatishitole.in/) · [Read the case study](https://github.com/MahatiShitole/think-it-out-loud-product-case-study) · [Open the five product documents](https://github.com/MahatiShitole/think-it-out-loud-product-case-study/tree/main/documentation)
 
-**Other projects:** [Workplace safety and risk analysis](https://github.com/MahatiShitole/ehs_management_system) · [Applicant tracking and job matching](https://github.com/MahatiShitole/ai-driven-ats)
+[![Forge AI: Career intelligence and recruitment. AI product case study.](https://raw.githubusercontent.com/MahatiShitole/forge-ai/main/assets/forge-ai.png)](https://github.com/MahatiShitole/forge-ai)
+
+**Forge AI · Product discovery and development · Four-person academic team**  
+I interviewed job seekers and a recruiter, then helped build a tool for comparing résumés with job descriptions. Our project earned **KSCST Best Project of the Year** recognition. A follow-up test showed why a reviewer needs to see the text: “I have never used SQL” landed in the same group as “I have used SQL.”
+
+[Explore Forge AI](https://github.com/MahatiShitole/forge-ai) · [Read the experiment](https://github.com/MahatiShitole/forge-ai/blob/main/docs/evaluation.md)
+
+**Other project:** [Workplace safety and risk analysis](https://github.com/MahatiShitole/ehs_management_system)
 
 ## Product management
 
