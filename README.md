@@ -32,7 +32,12 @@ I interviewed job seekers and a recruiter, then helped build a tool for comparin
 
 [Explore Forge AI](https://github.com/MahatiShitole/forge-ai) · [Read the experiment](https://github.com/MahatiShitole/forge-ai/blob/main/docs/evaluation.md)
 
-**Other project:** [Workplace safety and risk analysis](https://github.com/MahatiShitole/ehs_management_system)
+[![EHS Management System. From incident report to verified action.](https://raw.githubusercontent.com/MahatiShitole/ehs-management-system/main/assets/ehs-management.png)](https://github.com/MahatiShitole/ehs-management-system)
+
+**EHS Management System · Workflow design and risk analysis**  
+When is a corrective action really complete? I separated implementation from verification in a guided demo and fixed a report that mixed costs across incidents. Two fictional cases also show why different risks can share the same score.
+
+[Explore the project](https://github.com/MahatiShitole/ehs-management-system) · [Read the case study](https://github.com/MahatiShitole/ehs-management-system/blob/main/docs/ehs-case-study.pdf)
 
 ## Product management
 
