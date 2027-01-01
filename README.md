@@ -16,6 +16,15 @@ I’m **Mahati Shitole**, based in Mumbai and looking for **Product Manager and 
 
 ## Featured products
 
+[![Shortlisted. A résumé emerging from the red postal slot on the live site.](assets/shortlisted.png)](https://shortlisted.shitolemahati.workers.dev/)
+
+**Shortlisted · AI career companion**  
+I built Shortlisted around a question: *which line in my résumé actually supports this requirement?* Job seekers can check that evidence, approve edits, explore roles and practise interviews with HIRO. The résumé is parsed in the browser. Cloud AI is optional.
+
+**A decision from Labs:** Adding MiniLM embeddings to the rules left F1 unchanged at **97.3% on 95 comparable synthetic examples**. So similarity can suggest a passage for review, but cannot approve a claim. Labs shows the misses, including why “We skipped UAT” fooled the matcher.
+
+[Try Shortlisted](https://shortlisted.shitolemahati.workers.dev/) · [Explore Labs](https://shortlisted.shitolemahati.workers.dev/labs) · [View the source](https://github.com/MahatiShitole/shortlisted)
+
 [![Think It Out Loud. A speaking playground for students, shown on its real home screen. Open the case study.](assets/think-it-out-loud.png)](https://github.com/MahatiShitole/think-it-out-loud-product-case-study)
 
 **Think It Out Loud · Founder & Product Lead**  
